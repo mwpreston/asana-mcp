@@ -10,6 +10,8 @@ An MCP (Model Context Protocol) server that connects Claude Code to your Asana w
 ## Installation
 
 ```bash
+git clone https://github.com/mwpreston/asana-mcp.git
+cd asana-mcp
 npm install
 npm run build
 ```
